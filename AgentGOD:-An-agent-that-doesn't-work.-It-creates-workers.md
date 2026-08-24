@@ -1,8 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>AgentGOD</h1>
-<h3><em>An agent that doesn't work. It creates workers.</em></h3>
-<hr>
 <p>Every AI agent framework you've used so far asks the same question before you've even opened the editor:</p>
 <blockquote>
 <p><strong>"Which agents do I need to build?"</strong></p>
